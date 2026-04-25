@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fynae Store | Kerudung Elegan</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+        background: #fafafa;
+        color: #333;
+    }
+
+    /* Navbar */
+    header {
+        background: #8B5E3C;
+        padding: 15px 50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: white;
+        position: sticky;
+        top: 0;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin-left: 20px;
+        font-weight: 500;
+    }
+
+    nav a:hover {
+        text-decoration: underline;
+    }
+
+    /* Hero */
+    .hero {
+        height: 400px;
+        background: url('https://via.placeholder.com/1200x400') center/cover;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        text-align: center;
+    }
+
+    .hero h2 {
+        font-size: 40px;
+        background: rgba(0,0,0,0.5);
+        padding: 20px;
+        border-radius: 10px;
+    }
+
+    /* Section */
+    section {
+        padding: 50px;
+        text-align: center;
+    }
+
+    h2 {
+        margin-bottom: 30px;
+        color: #8B5E3C;
+    }
+
+    /* Produk */
+    .produk {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+        gap: 20px;
+    }
+
+    .card {
+        background: white;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        padding: 15px;
+        transition: 0.3s;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    .card img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .card h3 {
+        margin: 10px 0;
+    }
+
+    .price {
+        color: #8B5E3C;
+        font-weight: bold;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 10px 20px;
+        background: #8B5E3C;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+    }
+
+    .btn:hover {
+        background: #6d472d;
+    }
+
+    /* Tentang */
+    .about {
+        max-width: 700px;
+        margin: auto;
+        line-height: 1.6;
+    }
+
+    /* Kontak */
+    .contact a {
+        display: inline-block;
+        margin-top: 15px;
+        background: green;
+        color: white;
+        padding: 12px 20px;
+        border-radius: 5px;
+        text-decoration: none;
+    }
+
+    /* Footer */
+    footer {
+        background: #333;
+        color: white;
+        text-align: center;
+        padding: 20px;
+    }
+</style>
+
+</head>
+<body>
+
+<!-- Navbar -->
+<header>
+    <h1>Fynae Store</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#produk">Produk</a>
+        <a href="#about">Tentang</a>
+        <a href="#contact">Kontak</a>
+    </nav>
+</header>
+
+<!-- Hero -->
+<div class="hero">
+    <h2>Selamat Datang Di Toko Online Kerudung Stylish & Berkualitas untuk Anda</h2>
+</div>
+
+<!-- Produk -->
+<section id="produk">
+    <h2>Produk Kami</h2>
+    <div class="produk">
+
+        <div class="card">
+            <img src="gambar/voal.jpg" alt="">
+            <h3>Voal Premium</h3>
+            <p class="price">Rp 35.000</p>
+            <a href="#" class="btn">Beli</a>
+        </div>
+
+        <div class="card">
+            <img src="gambar/corak 11.jpg" alt="">
+            <h3>Pashmina Corak</h3>
+            <p class="price">Rp 200.000</p>
+            <a href="#" class="btn">Beli</a>
+        </div>
+
+        <div class="card">
+            <img src="gambar/kerudung segi empat.jpg" alt="">
+            <h3>Segi Empat Polos</h3>
+            <p class="price">Rp 25.000</p>
+            <a href="#" class="btn">Beli</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- Tentang -->
+<section id="about">
+    <h2>Tentang Kami</h2>
+    <div class="about">
+        <p>
+            Fynae Store adalah toko kerudung yang menyediakan berbagai pilihan hijab 
+            modern, elegan, dan nyaman digunakan sehari-hari. Kami berkomitmen 
+            memberikan produk berkualitas dengan harga terjangkau untuk semua wanita Indonesia.
+        </p>
+    </div>
+</section>
+
+<!-- Kontak -->
+<section id="contact">
+    <h2>Kontak Kami</h2>
+    <div class="contact">
+        <p>Pesan sekarang melalui WhatsApp:</p>
+        <a href="c:\Users\fitri\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\07FD7098AC97002B17CFA1050E3F411EE5DAE046\transfers\2026-17\WhatsApp Image 2026-04-25 at 1">Chat WhatsApp</a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Fynae Store | Follow us on Instagram @fynaestore</p>
+</footer>
+
+</body>
+</html>
